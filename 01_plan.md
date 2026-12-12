@@ -1,4 +1,4 @@
-# 01 — Project Plan
+# Project Plan
 
 ## 1. Tujuan Proyek
 MTK CLI dikembangkan sebagai aplikasi Command Line Interface menggunakan Python untuk membantu mahasiswa mencatat, mengelola, dan memantau tugas kuliah berdasarkan mata kuliah, tenggat waktu, prioritas, dan status penyelesaian.
