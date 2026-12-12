@@ -1,4 +1,4 @@
-# 03 — Use Case
+# Use Case
 
 ## 1. Aktor
 **Mahasiswa** merupakan satu-satunya aktor yang menjalankan MTK CLI melalui terminal.
