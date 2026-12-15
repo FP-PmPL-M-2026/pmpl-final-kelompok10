@@ -109,16 +109,8 @@ python todo.py
 
 Aplikasi ini ditujukan bagi mahasiswa yang membutuhkan alat sederhana untuk mencatat, mengorganisasi, dan memantau tugas perkuliahan.
 
-## 9. Pengembangan Selanjutnya
-
-Pengembangan MTK CLI dapat dilakukan dengan menambahkan:
-- Fitur pencarian tugas.
-- Fitur penyelesaian tugas.
-- Pengelompokan tugas berdasarkan mata kuliah.
-- Tampilan laporan tugas yang telah dan belum diselesaikan.
-
 ---
 
-**MTK CLI – Manajemen Tugas & Tenggat Kuliah**
+**MTK CLI – Manajemen Tugas Kuliah**
 
 *Designed to make academic task management simpler and more organized.*
