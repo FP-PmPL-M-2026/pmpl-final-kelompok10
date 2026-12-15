@@ -1,0 +1,47 @@
+[
+    {
+        "id": "T001",
+        "nama_tugas": "FP Dasprog",
+        "mata_kuliah": "Dasar Pemrograman",
+        "prioritas": "Tinggi",
+        "tenggat_waktu": "2026-12-13",
+        "status": "Belum Selesai",
+        "mata_kuliah_id": "MK001"
+    },
+    {
+        "id": "T002",
+        "nama_tugas": "FP PmPL",
+        "mata_kuliah": "PmPL",
+        "prioritas": "Tinggi",
+        "tenggat_waktu": "2026-12-12",
+        "status": "Belum Selesai",
+        "mata_kuliah_id": "MK002"
+    },
+    {
+        "id": "T003",
+        "nama_tugas": "FP ALin",
+        "mata_kuliah": "Aljabar Linear",
+        "prioritas": "Tidak ada",
+        "tenggat_waktu": "2026-12-17",
+        "status": "Selesai",
+        "mata_kuliah_id": "MK003"
+    },
+    {
+        "id": "T005",
+        "nama_tugas": "FP Basdat",
+        "mata_kuliah": "Basis Data",
+        "prioritas": "Rendah",
+        "tenggat_waktu": "2026-12-22",
+        "status": "Belum Selesai",
+        "mata_kuliah_id": "MK004"
+    },
+    {
+        "id": "T006",
+        "nama_tugas": "FP Alin",
+        "mata_kuliah": "Alin",
+        "prioritas": "Tidak ada",
+        "tenggat_waktu": "2026-12-17",
+        "status": "Selesai",
+        "mata_kuliah_id": "MK005"
+    }
+]

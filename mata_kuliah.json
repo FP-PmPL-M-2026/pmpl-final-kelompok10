@@ -1,0 +1,26 @@
+[
+    {
+        "id": "MK001",
+        "nama": "Dasar Pemrograman"
+    },
+    {
+        "id": "MK002",
+        "nama": "PmPL"
+    },
+    {
+        "id": "MK003",
+        "nama": "Aljabar Linear"
+    },
+    {
+        "id": "MK004",
+        "nama": "Basis Data"
+    },
+    {
+        "id": "MK005",
+        "nama": "Alin"
+    },
+    {
+        "id": "MK006",
+        "nama": "Kalkulus"
+    }
+]
