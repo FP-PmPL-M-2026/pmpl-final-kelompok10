@@ -1,4 +1,4 @@
-# 05 — Testing (Pengujian)
+# Testing (Pengujian)
 
 ## 1. Tujuan
 Memastikan perilaku program sesuai dengan kebutuhan dan rancangan yang tercermin pada kode Python.
