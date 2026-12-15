@@ -1,4 +1,4 @@
-# 04 — Design (Perancangan Sistem)
+# Design (Perancangan Sistem)
 
 ## 1. Arsitektur
 Sistem terdiri dari antarmuka CLI, logika aplikasi Python, dan penyimpanan JSON. Mahasiswa memberikan input melalui menu; program memvalidasi dan memproses data, kemudian membaca atau menulis berkas JSON.
